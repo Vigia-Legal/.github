@@ -1,6 +1,6 @@
 # Vigía Legal
 
-Cumplimiento REPSE para empresas en México. Vigía Legal lleva el expediente de cada proveedor, valida sus documentos contra el SAT, el IMSS, el INFONAVIT y la STPS, y da un veredicto antes de cada pago. Así se controla el riesgo de responsabilidad solidaria y de perder la deducción.
+Cumplimiento REPSE para empresas en México. Vigía Legal lleva el expediente de cada proveedor, revisa sus documentos del SAT, el IMSS, el INFONAVIT y la STPS, y da un veredicto antes de cada pago. Así se controla el riesgo de responsabilidad solidaria y de perder la deducción.
 
 Todo lo que hace la plataforma se puede operar por API, por webhooks o desde su agente de IA por MCP.
 
@@ -18,4 +18,4 @@ Todo lo que hace la plataforma se puede operar por API, por webhooks o desde su 
 
 ---
 
-**English.** Vigía Legal is a REPSE compliance platform for companies in Mexico: supplier records, document validation against SAT, IMSS, INFONAVIT and STPS, and a verdict before each payment. Available by API, webhooks and MCP. Start with [vigialegal-sdk](https://github.com/Vigia-Legal/vigialegal-sdk).
+**English.** Vigía Legal is a REPSE compliance platform for companies in Mexico: supplier records, review of SAT, IMSS, INFONAVIT and STPS documents, and a verdict before each payment. Available by API, webhooks and MCP. Start with [vigialegal-sdk](https://github.com/Vigia-Legal/vigialegal-sdk).
